@@ -156,7 +156,10 @@ test("metadata: .gitignore protects against multi-host conflict files and lock p
 test("metadata: SECURITY.md documents supported versions and SLA", () => {
   const sec = readText("SECURITY.md");
   assert.ok(sec.includes("1.1.x"), "SECURITY.md must list 1.1.x as supported");
-  assert.ok(sec.includes("security@open-bricks.org"), "SECURITY.md must list umbrella security contact");
+  const fallback = "https://github.com/file-bricks/RSS-BOOK/issues/new?title=Security%20contact%20request";
+  const [german, english] = sec.split("## English");
+  assert.ok(german.includes(fallback), "German policy must link the contact-only fallback");
+  assert.ok(english?.includes(fallback), "English policy must link the contact-only fallback");
   assert.ok(sec.includes("48"), "SECURITY.md must commit to 48h initial response SLA");
 });
 

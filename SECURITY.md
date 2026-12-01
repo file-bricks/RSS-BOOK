@@ -11,17 +11,12 @@
 
 ### Sicherheitslücken melden
 
-Bitte melden Sie Sicherheitsprobleme verantwortungsvoll:
+Wenn auf der [Advisories-Seite](https://github.com/file-bricks/RSS-BOOK/security/advisories) die Schaltfläche für private Schwachstellenmeldungen verfügbar ist, verwenden Sie das private Formular. Geben Sie dort die betroffene Version, eine Beschreibung, Reproduktionsschritte und mögliche Auswirkungen an.
 
-1. **Kein öffentliches Issue eröffnen**
-2. GitHub Private Vulnerability Reporting verwenden: `Security` -> `Advisories` -> `New`
-3. Beschreibung, Reproduktionsschritte, betroffene Version und mögliche Auswirkungen angeben
-
-Falls Private Vulnerability Reporting im Repository nicht verfügbar ist, kontaktieren Sie uns per E-Mail und veröffentlichen Sie keine Details in einem öffentlichen Issue.
+Wenn das private Formular fehlt, öffnen Sie eine [öffentliche Kontaktanfrage](https://github.com/file-bricks/RSS-BOOK/issues/new?title=Security%20contact%20request). Bitten Sie darin ausschließlich um einen vertraulichen Meldeweg. Teilen Sie keine Details zur Schwachstelle, Protokolle, Dateien oder personenbezogenen Daten. Warten Sie auf einen privaten Kontakt, bevor Sie die eigentliche Meldung übermitteln.
 
 ### Kontakt & Reaktionszeit (INV-SLA-10)
 
-- E-Mail (Ökosystem & Umbrella): `security@open-bricks.org`, `security@ellmos.ai`
 - Erstbestätigung: innerhalb von 48 Stunden (INV-SLA-10)
 - Triage & Behebungszeitplan: innerhalb von 5 Werktagen
 
@@ -55,17 +50,12 @@ RSS-BOOK ist ein Open-Source-Projekt im file-bricks / open-bricks Ökosystem. Kr
 
 ### Reporting a Vulnerability
 
-Please report security issues responsibly:
+If the [Advisories page](https://github.com/file-bricks/RSS-BOOK/security/advisories) offers private vulnerability reporting, submit the affected version, a description, reproduction steps, and potential impact through the private form.
 
-1. **Do not open a public issue**
-2. Use GitHub Private Vulnerability Reporting: `Security` -> `Advisories` -> `New`
-3. Include a description, reproduction steps, affected version, and potential impact
-
-If private vulnerability reporting is not available in this repository, contact us via email and do not publish details in a public issue.
+If the private form is unavailable, open a [public contact request](https://github.com/file-bricks/RSS-BOOK/issues/new?title=Security%20contact%20request). Ask only for a confidential reporting channel. Keep vulnerability details, logs, files, and personal data out of the public issue. Wait for a private contact before sending the report itself.
 
 ### Contact & SLA (INV-SLA-10)
 
-- Email (Ecosystem & Umbrella): `security@open-bricks.org`, `security@ellmos.ai`
 - Initial confirmation: within 48 hours (INV-SLA-10)
 - Triage & remediation timeline: within 5 business days
 
