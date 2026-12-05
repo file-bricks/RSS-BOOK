@@ -115,8 +115,10 @@ test("metadata: llms.txt has no merge conflicts, is updated, and reflects archit
   assert.ok(llms.includes("Quick Navigation"), "llms.txt must reference quick navigation");
 });
 
-test("metadata: MARKETING-LOG.txt exists and records Pfad B discoverability audit", () => {
-  assert.ok(fs.existsSync(path.join(rootDir, "MARKETING-LOG.txt")), "MARKETING-LOG.txt must exist");
+test("metadata: the internal marketing log is ignored and audited when present", () => {
+  assert.match(readText(".gitignore"), /^\/MARKETING-LOG\.txt\r?$/m);
+  if (!fs.existsSync(path.join(rootDir, "MARKETING-LOG.txt"))) return;
+
   const log = readText("MARKETING-LOG.txt");
   assert.ok(log.includes("Pfad B"), "MARKETING-LOG.txt must record Pfad B audit");
   assert.ok(log.includes("2026-09-18"), "MARKETING-LOG.txt must record date 2026-09-18");
